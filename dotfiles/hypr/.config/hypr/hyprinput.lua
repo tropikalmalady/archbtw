@@ -33,3 +33,8 @@ hl.device({
     name        = "compx-vxe-nordicmouse-1k-dongle-3",
     sensitivity = -0.6,
 })
+
+hl.device({
+    name        = "keychron--keychron-link-km",
+    sensitivity = -0.6,
+})
