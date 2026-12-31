@@ -4,6 +4,10 @@ calendar_credentials_v1 = true
 [template_store]
 sort = "name_asc"
 
+[theme_templates]
+applied_builtin_ids = "btop gtk3 gtk4 hyprland kcolorscheme kitty qt scroll starship"
+applied_community_ids = "fastfetch neovim opencode papirus-icons spicetify ungoogled-chromium yazi zed"
+
 [wallpaper_panel]
 flatten = false
 sort = "date_desc"

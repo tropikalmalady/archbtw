@@ -32,6 +32,7 @@ linux-firmware
 lynis
 neovim
 noctalia
+noctalia-greeter
 opencode
 openssh
 papirus-icon-theme

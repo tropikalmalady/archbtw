@@ -4,7 +4,9 @@ source ~/.local/share/zsh/plugins/zsh-shift-select/zsh-shift-select.plugin.zsh
 
 alias zrc="nvim ~/.zshrc"
 alias ll="ls -la"
-alias homelab="ssh -4 tropikalmalady@homelab.local"
+alias homelab="ssh -4 tropikalmalady@192.168.1.9"
+alias mountwin="sudo mount -t ntfs3 -o uid=$(id -u),gid=$(id -g) /dev/nvme0n1p3 /mnt/windows"
+alias mountpen="sudo mount /dev/sdb1 /mnt/ventoy"
 
 bindkey '\eOH' beginning-of-line
 bindkey '\eOF' end-of-line

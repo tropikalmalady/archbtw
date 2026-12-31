@@ -36,5 +36,5 @@ hl.device({
 
 hl.device({
     name        = "keychron--keychron-link-km",
-    sensitivity = -0.6,
+    sensitivity = -0.8,
 })

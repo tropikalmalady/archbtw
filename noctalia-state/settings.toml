@@ -1,10 +1,10 @@
-config_version = 13
+config_version = 20
 
 [bar]
 order = [ "default" ]
 
     [bar.default]
-    background_opacity = 0.86999998055398464
+    background_opacity = 0.8699999805539846
     capsule_padding = 8.0
     concave_edge_corners = false
     enabled = true
@@ -31,6 +31,8 @@ order = [ "default" ]
 enable_ddcutil = true
 minimum_brightness = 0.19999999552965164
 sync_all_monitors = true
+
+[calendar]
 
 [control_center]
 hidden_tabs = [ "network", "bluetooth" ]
@@ -122,11 +124,11 @@ widget_order = [
     type = "login_box"
 
         [lockscreen_widgets.widget."lockscreen-login-box@DP-2".settings]
-        background_color = "surface_variant"
-        background_opacity = 0.80000000000000004
+        background_color = "surface_container"
+        background_opacity = 0.8
         background_radius = 12.0
         center_password_text = true
-        input_opacity = 0.80000000000000004
+        input_opacity = 0.8
         input_radius = 6.0
         layout = "compact"
         show_caps_lock = true
@@ -149,7 +151,7 @@ widget_order = [
     type = "login_box"
 
         [lockscreen_widgets.widget."lockscreen-login-box@FALLBACK".settings]
-        background_color = "surface_variant"
+        background_color = "surface_container"
         background_opacity = 0.88
         background_radius = 12.0
         center_password_text = false
@@ -177,7 +179,7 @@ widget_order = [
     type = "login_box"
 
         [lockscreen_widgets.widget."lockscreen-login-box@HDMI-A-1".settings]
-        background_color = "surface_variant"
+        background_color = "surface_container"
         background_opacity = 0.88
         background_radius = 12.0
         center_password_text = false
@@ -243,7 +245,9 @@ polkit_agent = true
     [shell.launcher]
     categories = false
     compact = true
+    layout = "simple"
     show_app_actions = true
+    show_app_origin_indicator = false
 
     [shell.panel]
     borders = false
@@ -298,8 +302,8 @@ builtin = "Tokyo-Night"
 community_palette = "Gruber Darker"
 custom_palette = "wallhaven-yq9dpx-dys"
 mode = "dark"
-source = "community"
-wallpaper_scheme = "m3-rainbow"
+source = "wallpaper"
+wallpaper_scheme = "m3-monochrome"
 
     [theme.templates]
     builtin_ids = [ "btop", "gtk3", "gtk4", "hyprland", "kcolorscheme", "kitty", "qt", "scroll", "starship" ]
@@ -312,13 +316,13 @@ directory_light = "/home/tropikalmalady/Pictures/wallpapers"
 transition_on_startup = true
 
     [wallpaper.default]
-    path = "/home/tropikalmalady/Pictures/wallpapers/wallhaven-qrow67.png"
+    path = "/home/tropikalmalady/Pictures/wallpapers/wallhaven-85yl61.png"
 
     [wallpaper.last]
-    path = "/home/tropikalmalady/Pictures/wallpapers/wallhaven-qrow67.png"
+    path = "/home/tropikalmalady/Pictures/wallpapers/wallhaven-85yl61.png"
 
     [wallpaper.monitors.DP-2]
-    path = "/home/tropikalmalady/Pictures/wallpapers/wallhaven-qrow67.png"
+    path = "/home/tropikalmalady/Pictures/wallpapers/wallhaven-85yl61.png"
 
     [wallpaper.monitors.HDMI-A-1]
     path = "/home/tropikalmalady/Pictures/wallpapers/wallhaven-qrow67.png"
